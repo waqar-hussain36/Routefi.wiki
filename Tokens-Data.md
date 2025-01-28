@@ -2,10 +2,10 @@
 ****Method:** GET**    
 **API:**    
 ```
-[Latest token info url](https://www.okx.com/priapi/v1/dx/market/v2/latest/info?tokenContractAddress=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&chainId=501&t=1738083484102)
+https://www.okx.com/priapi/v1/dx/market/v2/latest/info?tokenContractAddress=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&chainId=501&t=1738083484102
 ```
    
-**Response: **
+**Response:**
 ```
 {
     "code": 0,
@@ -73,7 +73,7 @@
     "error_message": "",
     "msg": ""
 }
-...
+```
 
 ## Market overview and social links      
 ****Method:** GET**    
