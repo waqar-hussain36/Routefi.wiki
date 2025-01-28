@@ -1,5 +1,5 @@
 ## Latest token info   
-****Method:** GET**    
+**Method:** GET     
 **API:**    
 ```
 https://www.okx.com/priapi/v1/dx/market/v2/latest/info?tokenContractAddress=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&chainId=501&t=1738083484102
@@ -76,7 +76,7 @@ https://www.okx.com/priapi/v1/dx/market/v2/latest/info?tokenContractAddress=6p6x
 ```
 
 ## Market overview and social links      
-****Method:** GET**    
+**Method:** GET       
 **API:**
 ```
 https://www.okx.com/priapi/v1/dx/market/v2/token/overview?chainId=501&tokenContractAddress=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&t=1738071005137
@@ -191,7 +191,7 @@ https://www.okx.com/priapi/v1/dx/market/v2/token/overview?chainId=501&tokenContr
 ```
 
 ## Analyse market risk     
-****Method:** GET**    
+**Method:** GET        
 **API:**    
 ```
 https://www.okx.com/priapi/v1/dx/market/v2/risk/new/check?chainId=501&tokenContractAddress=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&t=1738071005139
@@ -330,7 +330,7 @@ https://www.okx.com/priapi/v1/dx/market/v2/risk/new/check?chainId=501&tokenContr
 * type= 2 for interval 4h
 * type= 3 for interval 24h
 
-****Method:** GET    
+**Method:** GET    
 **API:**    
 ```
 https://www.okx.com/priapi/v1/dx/market/v2/trading-history/info?type=1&chainId=501&tokenContractAddress=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&t=1738084910375
@@ -358,7 +358,7 @@ https://www.okx.com/priapi/v1/dx/market/v2/trading-history/info?type=1&chainId=5
 }
 ```
 ## Token trading history       
-****Method:** POST    
+**Method:** POST    
 **API:**  
 ```
 https://www.okx.com/priapi/v1/dx/market/v2/trading-history/filter-list?t=1738082993137
@@ -474,7 +474,7 @@ https://www.okx.com/priapi/v1/dx/market/v2/trading-history/filter-list?t=1738082
 ```
      
 ## Token holders     
-****Method:** GET**    
+**Method:** GET    
 **API:**     
 ```
 https://www.okx.com/priapi/v1/dx/market/v2/holders/tag/filter?chainId=501&tokenAddress=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&t=1738068676349
@@ -534,7 +534,7 @@ https://www.okx.com/priapi/v1/dx/market/v2/holders/tag/filter?chainId=501&tokenA
     }
 ```
 ## Token holders ranking list       
-****Method:** GET**    
+**Method:** GET    
 **API:** 
 ```
 https://www.okx.com/priapi/v1/dx/market/v2/holders/ranking-list?chainId=501&tokenAddress=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&t=1738081185227
@@ -834,3 +834,56 @@ https://www.okx.com/priapi/v1/dx/market/v2/pool-liquidity/change-history/filter-
    }
 }
 ``` 
+## Graph data   
+**Note:** We can fetch graph data for different intervals by changing the **bar** in the payload.     
+* bar= (3,5,15,30)m for interval minutes
+* bar= 1,2,4,6,12)H for interval hours
+* bar= (1,2,3,5)D for interval days
+* bar= 1W for interval week
+* bar= (1,3)M for interval months
+
+**Method:** Get    
+**API:**   
+```
+https://www.okx.com/priapi/v5/dex/token/market/dex-token-hlc-candles?chainId=501&address=6p6xgHyF7AeE6TZkSmFsko444wqoP15icUSqi2jfGiPN&after=1738085568000&bar=1H&limit=118&t=1738085508829
+```
+**Response:**   
+```
+{
+    "code": "0",
+    "msg": "",
+    "data": [
+        [
+            "1738083600000",
+            "29.25275239264606035",
+            "29.773485080575575247",
+            "26.598743325734917501",
+            "29.604168389709334585",
+            "141369.210828",
+            "4168153.9734083354899999",
+            "0"
+        ],
+        [
+            "1738080000000",
+            "29.890740249343806908",
+            "30.307323047427475067",
+            "26.466862373262869446",
+            "29.25275239264606035",
+            "433791.966748",
+            "12714633.8035163717400004",
+            "1"
+        ],
+        [
+            "1738076400000",
+            "29.170862331414784346",
+            "30.172536671016833873",
+            "26.811980751588478915",
+            "29.890740249343806908",
+            "557868.791777",
+            "16614834.0533489586899752",
+            "1"
+        ],
+         ....................
+    ]
+}
+```
