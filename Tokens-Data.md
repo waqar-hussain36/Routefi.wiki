@@ -367,7 +367,7 @@ https://www.okx.com/priapi/v1/dx/market/v2/trading-history/filter-list?t=1738082
 ```
 {
     "desc":true,  // optional
-    "limit":100,  // optional
+    "limit":100,  // optional, max limit 1000
     "orderBy":"timestamp",  // optional
     "tradingHistoryFilter":{
         "chainId":501, // required
@@ -719,7 +719,7 @@ https://www.okx.com/priapi/v1/dx/market/v2/pool-liquidity/change-history/filter-
 ```
 {
     "desc":true,  // optional
-    "limit":100,  // optional
+    "limit":100,  // optional, max limit 1000
     "orderBy":"timestamp",  // optional
     "poolHistoryFilter":{
         "chainId":501, // required
