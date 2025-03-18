@@ -132,7 +132,7 @@ https://api.coinmarketcap.com/kline/v3/k-line/candles/14/29448272?reverse-order=
 }
 ```
 
-## Trade History   
+## Pool Listing       
 **Source:** Derived from CMC inspection      
 **Methor:** POST      
 **API:** 
