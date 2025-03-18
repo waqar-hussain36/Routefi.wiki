@@ -107,7 +107,169 @@ https://pro-api.coinmarketcap.com/v4/dex/pairs/ohlcv/historical
 ```
 https://api.coinmarketcap.com/kline/v3/k-line/candles/14/29448272?reverse-order=false&usd=true&pm=p&type=5m&to=1742289476000&countBack=300
 ```
+**Response:**
+```
+{
+    "data": [
+        {
+            "time": 1742199600000,
+            "open": 0.11877796715689751,
+            "high": 0.12280033396032901,
+            "low": 0.11371118187534282,
+            "close": 0.11672393913074874,
+            "volume": 605305.9202917889155554,
+            "strTime": "2025-03-17T08:20:00.000Z"
+        },
+        ..............................
+    ],
+    "status": {
+        "timestamp": "2025-03-18T10:27:42.233Z",
+        "error_code": "0",
+        "error_message": "SUCCESS",
+        "elapsed": "0",
+        "credit_count": 0
+    }
+}
+```
 
+## Trade History   
+**Source:** Derived from CMC inspection      
+**Methor:** POST      
+**API:** 
+```
+https://api.coinmarketcap.com/dexer/v3/dexer/multi-pairs
+```
+**Payload:**
+```
+"auditPassed": true,
+"minLiquidity": 10000,
+"page": 1,
+"pageSize": 1,
+"sortBy": "finalScore",
+"sortType": "desc",
+"type": "trending"
+
+```
+
+**Response:** 
+```
+{
+    "data": {
+        "pageNum": 1,
+        "pageSize": 1,
+        "total": "12932",
+        "hasNextPage": true,
+        "lastUpdateTime": "1742293834895",
+        "dateTimestamp": "1742293834895",
+        "nextPageIndex": "17.309:29448272",
+        "pageList": [
+            {
+                "platformId": 14,
+                "dexerPlatformName": "BSC",
+                "platformCryptoId": 1839,
+                "poolId": "29448272",
+                "address": "0x90a54475d512b8f3852351611c38fad30a513491",
+                "priceUsd": "0.19102681598582213",
+                "priceQuote": "0.000300002921970565",
+                "liquidity": "5648586.038122717",
+                "marketCap": "191026815.98582214",
+                "fdv": "191026815.98582214",
+                "reverseOrder": false,
+                "poolCreationDate": "1741858573000",
+                "riskyItems": 0,
+                "attentionItems": 0,
+                "securitySubItemCount": 10,
+                "securityLevel": "safe",
+                "historical": [
+                    {
+                        "type": "5m",
+                        "txs": "87",
+                        "volume": "73074.50387684033",
+                        "buys": "46",
+                        "sells": "41",
+                        "priceChange": "0.5410"
+                    },
+                    {
+                        "type": "1h",
+                        "txs": "1947",
+                        "volume": "3046012.5784798726",
+                        "buys": "1083",
+                        "sells": "864",
+                        "priceChange": "2.3993"
+                    },
+                    {
+                        "type": "4h",
+                        "txs": "7350",
+                        "volume": "11876080.894601969",
+                        "buys": "4005",
+                        "sells": "3345",
+                        "priceChange": "-3.7782"
+                    },
+                    {
+                        "type": "24h",
+                        "txs": "55126",
+                        "volume": "92296928.26481563",
+                        "buys": "30982",
+                        "sells": "24144",
+                        "priceChange": "44.1076"
+                    }
+                ],
+                "searchSort": [
+                    "17.309",
+                    "29448272"
+                ],
+                "dexerInfo": {
+                    "id": 6706,
+                    "name": "PancakeSwap v3 (BSC)"
+                },
+                "baseToken": {
+                    "cryptoId": 36041,
+                    "name": "mubarak",
+                    "symbol": "mubarak",
+                    "address": "0x5c85d6c6825ab4032337f11ee92a72df936b46f6",
+                    "websiteUrl": "https://www.mubarak-cto.com/",
+                    "twitterUrl": "https://twitter.com/mubarak_cto"
+                },
+                "quoteToken": {
+                    "name": "Wrapped BNB",
+                    "symbol": "WBNB",
+                    "address": "0xbb4cdb9cbd36b01bd1cbaebf2de08d9173bc095c"
+                },
+                "securityScanResultList": [
+                    {
+                        "id": 4,
+                        "name": "honey_pot",
+                        "status": "g"
+                    },
+                    {
+                        "id": 5,
+                        "name": "verified",
+                        "status": "g"
+                    },
+                    {
+                        "id": 6,
+                        "name": "renounced",
+                        "status": "g"
+                    },
+                    {
+                        "id": 7,
+                        "name": "locked",
+                        "status": "g"
+                    }
+                ],
+                "dataCenterUpdateTime": "1742293757000"
+            }
+        ]
+    },
+    "status": {
+        "timestamp": "2025-03-18T10:30:34.895Z",
+        "error_code": "0",
+        "error_message": "SUCCESS",
+        "elapsed": "0",
+        "credit_count": 0
+    }
+}
+```
 ## Trade History   
 **Source:** Derived from CMC inspection      
 **Methor:** GET      
