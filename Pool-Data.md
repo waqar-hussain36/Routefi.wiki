@@ -2,7 +2,7 @@
 ## Candles Data        
 **Source:** Derived from CMC Documentation            
 **Method:** GET   
-API:
+**API:**     
 ```
 https://pro-api.coinmarketcap.com/v4/dex/pairs/ohlcv/historical
 ```
@@ -103,7 +103,7 @@ https://pro-api.coinmarketcap.com/v4/dex/pairs/ohlcv/historical
 **Method:** GET   
 **Note:** possible values for **type**(1m,5m,15m,30m,1h,4h,8h,12h,1d)    
 * Type is used for intervals    
-API:
+**API:**     
 ```
 https://api.coinmarketcap.com/kline/v3/k-line/candles/14/29448272?reverse-order=false&usd=true&pm=p&type=5m&to=1742289476000&countBack=300
 ```
