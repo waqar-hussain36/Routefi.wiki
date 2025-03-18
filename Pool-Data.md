@@ -1,5 +1,5 @@
 # Collect Data From CMC    
-## Candles Data        
+## Candles Data From Document        
 **Source:** Derived from CMC Documentation            
 **Method:** GET   
 **API:**     
